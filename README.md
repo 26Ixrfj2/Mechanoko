@@ -3,7 +3,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/logo.png">
     <source media="(prefers-color-scheme: light)" srcset="assets/logo-dark.png">
-    <img alt="MechaNoko" src="assets/logo.png" width="240">
+    <img alt="MechaNoko" src="assets/logo.png" width="340">
   </picture>
 
   <h1>MechaNoko</h1>
@@ -25,6 +25,6 @@
 ---
 
 <div align="center">
-  <sub>© 2026 MechaNoko. All rights reserved regarding brand identity and visual assets.</sub><br>
+  <sub>© 2026 MechaNoko. All rights reserved regarding <a href="NOTICE">brand identity and visual assets</a>.</sub><br>
   <sub>Все права на название и визуальную айдентику защищены.</sub>
 </div>
