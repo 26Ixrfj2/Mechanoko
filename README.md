@@ -6,11 +6,10 @@
     <img alt="MechaNoko" src="assets/logo.png" width="240">
   </picture>
 
-  <h1>Mechanoko</h1>
+  <h1>MechaNoko</h1>
 
   <p>
-    <img src="https://shields.io" alt="Status">
-    <img src="https://shields.io" alt="License">
+    <code>STATUS: IN DEVELOPMENT</code> &nbsp;•&nbsp; <code>LICENSE: MIT</code>
   </p>
 
   <br>
@@ -25,6 +24,6 @@
 ---
 
 <div align="center">
-  <sub>© 2026 Mechanoko. All rights reserved regarding brand identity and visual assets.</sub><br>
+  <sub>© 2026 MechaNoko. All rights reserved regarding brand identity and visual assets.</sub><br>
   <sub>Все права на название и визуальную айдентику защищены.</sub>
 </div>
