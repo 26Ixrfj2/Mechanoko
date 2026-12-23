@@ -9,7 +9,8 @@
   <h1>MechaNoko</h1>
 
   <p>
-    <code>STATUS: IN DEVELOPMENT</code> &nbsp;•&nbsp; <code>LICENSE: MIT</code>
+    <img src="assets/badge-status.png" alt="Status: initializing" height="20">
+    <img src="assets/badge-license.png" alt="License: MIT" height="20">
   </p>
 
   <br>
